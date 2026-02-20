@@ -1,0 +1,37 @@
+{
+  "name": "cli-toolkit",
+  "version": "1.0.0",
+  "description": "开发者常用CLI工具集 - 让日常开发更高效",
+  "main": "index.js",
+  "bin": {
+    "cli-toolkit": "./index.js"
+  },
+  "scripts": {
+    "test": "node index.js"
+  },
+  "keywords": [
+    "cli",
+    "toolkit",
+    "tools",
+    "utilities",
+    "developer",
+    "batch-rename",
+    "scaffold",
+    "port-checker",
+    "notes",
+    "deduplicate"
+  ],
+  "author": "小小",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiaoxai/cli-toolkit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xiaoxai/cli-toolkit/issues"
+  },
+  "homepage": "https://github.com/xiaoxai/cli-toolkit#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
